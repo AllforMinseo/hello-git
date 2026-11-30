@@ -4,3 +4,4 @@ Remote: https://github.com/AllforMinseo/hello-git
 Branch practice by Alice
 Sync test by Alice
 Pull test by Alice
+CI test by Bob
